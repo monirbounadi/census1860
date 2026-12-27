@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the data, please cite it as below, with the version you used."
+type: dataset
+license: CC-BY-4.0
+title: "The Swedish Census of 1860"
+version: 0.1.0
+date-released: 2026-12-27
+authors:
+  - family-names: Bounadi
+    given-names: Monir
+    affiliation: "IIES, Stockholm University"
+abstract: "One row per person in the Swedish census of 1860, read by machine from the National Archives' photographs, coded after IPUMS' Swedish censuses of 1880 to 1910, with the words of the source and marks of quality beside the codes."
+references:
+  - type: generic
+    title: "Folkräkningen 1860, SE/RA/420401/03/H 1 A"
+    authors:
+      - name: "Riksarkivet, the National Archives of Sweden"

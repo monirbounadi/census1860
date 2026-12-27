@@ -1,0 +1,37 @@
+variable,county,rows,right
+sex,all,200,198
+sex,Göteborgs och Bohus län,40,40
+sex,Norrbottens län,40,40
+sex,Södermanlands län,40,40
+sex,Västerbottens län,40,39
+sex,Västmanlands län,40,39
+civil status,all,200,196
+civil status,Göteborgs och Bohus län,40,38
+civil status,Norrbottens län,40,40
+civil status,Södermanlands län,40,39
+civil status,Västerbottens län,40,40
+civil status,Västmanlands län,40,39
+smallpox,all,200,152
+smallpox,Göteborgs och Bohus län,22,21
+smallpox,Norrbottens län,40,38
+smallpox,Södermanlands län,35,34
+smallpox,Västerbottens län,38,34
+smallpox,Västmanlands län,28,25
+birthplace as written,all,200,177
+birthplace as written,Göteborgs och Bohus län,40,35
+birthplace as written,Norrbottens län,40,39
+birthplace as written,Södermanlands län,40,34
+birthplace as written,Västerbottens län,40,35
+birthplace as written,Västmanlands län,40,34
+words in the name cell,all,200,162
+words in the name cell,Göteborgs och Bohus län,40,33
+words in the name cell,Norrbottens län,40,37
+words in the name cell,Södermanlands län,40,30
+words in the name cell,Västerbottens län,40,34
+words in the name cell,Västmanlands län,40,28
+ditto marks in the name cell,all,200,186
+ditto marks in the name cell,Göteborgs och Bohus län,40,36
+ditto marks in the name cell,Norrbottens län,40,34
+ditto marks in the name cell,Södermanlands län,40,39
+ditto marks in the name cell,Västerbottens län,40,37
+ditto marks in the name cell,Västmanlands län,40,40

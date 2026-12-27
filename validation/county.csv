@@ -1,0 +1,164 @@
+county,variable,n,share_right,low,high
+Älvsborgs län,last name,55,0.855,0.764,0.945
+Älvsborgs län,first names,92,0.946,0.902,0.989
+Älvsborgs län,year of birth,93,1.0,1.0,1.0
+Älvsborgs län,name and year,93,0.892,0.828,0.957
+Älvsborgs län,"name and year, letter for letter",93,0.796,0.72,0.871
+Älvsborgs län,"name and year, less the readers' own errors",93,0.861,0.792,0.924
+Älvsborgs län,persons on the sheet found in the file,93,1.0,,
+Blekinge län,last name,50,0.8,0.68,0.9
+Blekinge län,first names,95,0.926,0.874,0.968
+Blekinge län,year of birth,95,0.947,0.895,0.989
+Blekinge län,name and year,95,0.8,0.716,0.874
+Blekinge län,"name and year, letter for letter",95,0.705,0.621,0.8
+Blekinge län,"name and year, less the readers' own errors",95,0.772,0.686,0.848
+Blekinge län,persons on the sheet found in the file,95,1.0,,
+Gävleborgs län,last name,57,0.965,0.912,1.0
+Gävleborgs län,first names,95,0.947,0.905,0.989
+Gävleborgs län,year of birth,95,0.979,0.947,1.0
+Gävleborgs län,name and year,95,0.916,0.853,0.968
+Gävleborgs län,"name and year, letter for letter",95,0.863,0.789,0.926
+Gävleborgs län,"name and year, less the readers' own errors",95,0.884,0.821,0.941
+Gävleborgs län,persons on the sheet found in the file,95,1.0,,
+Göteborgs och Bohus län,last name,56,0.929,0.857,0.982
+Göteborgs och Bohus län,first names,88,0.898,0.83,0.955
+Göteborgs och Bohus län,year of birth,89,0.989,0.966,1.0
+Göteborgs och Bohus län,name and year,89,0.876,0.809,0.944
+Göteborgs och Bohus län,"name and year, letter for letter",89,0.742,0.652,0.831
+Göteborgs och Bohus län,"name and year, less the readers' own errors",89,0.846,0.771,0.913
+Göteborgs och Bohus län,persons on the sheet found in the file,90,0.989,,
+Hallands län,last name,194,0.928,0.892,0.964
+Hallands län,first names,271,0.952,0.926,0.974
+Hallands län,year of birth,274,0.978,0.96,0.993
+Hallands län,name and year,274,0.898,0.861,0.934
+Hallands län,"name and year, letter for letter",274,0.825,0.777,0.869
+Hallands län,"name and year, less the readers' own errors",274,0.867,0.821,0.904
+Hallands län,persons on the sheet found in the file,275,0.996,,
+Jönköpings län,last name,63,0.841,0.746,0.921
+Jönköpings län,first names,94,0.926,0.872,0.979
+Jönköpings län,year of birth,94,0.957,0.915,0.989
+Jönköpings län,name and year,94,0.819,0.745,0.894
+Jönköpings län,"name and year, letter for letter",94,0.745,0.649,0.83
+Jönköpings län,"name and year, less the readers' own errors",94,0.791,0.705,0.863
+Jönköpings län,persons on the sheet found in the file,94,1.0,,
+Kalmar län,last name,61,0.82,0.721,0.902
+Kalmar län,first names,94,0.904,0.84,0.957
+Kalmar län,year of birth,94,0.926,0.872,0.968
+Kalmar län,name and year,94,0.745,0.649,0.83
+Kalmar län,"name and year, letter for letter",94,0.702,0.617,0.798
+Kalmar län,"name and year, less the readers' own errors",94,0.719,0.629,0.803
+Kalmar län,persons on the sheet found in the file,94,1.0,,
+Kopparbergs län,last name,46,0.935,0.848,1.0
+Kopparbergs län,first names,91,0.945,0.89,0.989
+Kopparbergs län,year of birth,93,0.957,0.914,0.989
+Kopparbergs län,name and year,93,0.892,0.828,0.957
+Kopparbergs län,"name and year, letter for letter",93,0.871,0.796,0.935
+Kopparbergs län,"name and year, less the readers' own errors",93,0.861,0.791,0.922
+Kopparbergs län,persons on the sheet found in the file,93,1.0,,
+Kristianstads län,last name,73,0.877,0.795,0.945
+Kristianstads län,first names,95,0.916,0.853,0.968
+Kristianstads län,year of birth,95,0.968,0.926,1.0
+Kristianstads län,name and year,95,0.821,0.747,0.895
+Kristianstads län,"name and year, letter for letter",95,0.747,0.663,0.832
+Kristianstads län,"name and year, less the readers' own errors",95,0.792,0.712,0.862
+Kristianstads län,persons on the sheet found in the file,95,1.0,,
+Kronobergs län,last name,67,0.91,0.836,0.97
+Kronobergs län,first names,95,0.937,0.884,0.979
+Kronobergs län,year of birth,96,0.969,0.927,1.0
+Kronobergs län,name and year,96,0.844,0.771,0.917
+Kronobergs län,"name and year, letter for letter",96,0.792,0.708,0.865
+Kronobergs län,"name and year, less the readers' own errors",96,0.814,0.739,0.881
+Kronobergs län,persons on the sheet found in the file,96,1.0,,
+Malmöhus län,last name,63,0.905,0.825,0.968
+Malmöhus län,first names,91,0.934,0.879,0.978
+Malmöhus län,year of birth,91,0.978,0.945,1.0
+Malmöhus län,name and year,91,0.846,0.769,0.912
+Malmöhus län,"name and year, letter for letter",91,0.758,0.67,0.846
+Malmöhus län,"name and year, less the readers' own errors",91,0.817,0.733,0.884
+Malmöhus län,persons on the sheet found in the file,91,1.0,,
+Norrbottens län,last name,42,0.786,0.643,0.905
+Norrbottens län,first names,93,0.968,0.925,1.0
+Norrbottens län,year of birth,93,0.957,0.914,0.989
+Norrbottens län,name and year,93,0.86,0.785,0.925
+Norrbottens län,"name and year, letter for letter",93,0.796,0.71,0.871
+Norrbottens län,"name and year, less the readers' own errors",93,0.83,0.754,0.896
+Norrbottens län,persons on the sheet found in the file,93,1.0,,
+Örebro län,last name,67,0.866,0.776,0.94
+Örebro län,first names,90,0.9,0.844,0.956
+Örebro län,year of birth,92,0.924,0.859,0.967
+Örebro län,name and year,92,0.815,0.728,0.891
+Örebro län,"name and year, letter for letter",92,0.793,0.707,0.87
+Örebro län,"name and year, less the readers' own errors",92,0.787,0.701,0.861
+Örebro län,persons on the sheet found in the file,92,1.0,,
+Östergötlands län,last name,71,0.859,0.775,0.93
+Östergötlands län,first names,95,0.863,0.8,0.926
+Östergötlands län,year of birth,95,1.0,1.0,1.0
+Östergötlands län,name and year,95,0.789,0.716,0.874
+Östergötlands län,"name and year, letter for letter",95,0.768,0.684,0.853
+Östergötlands län,"name and year, less the readers' own errors",95,0.762,0.679,0.84
+Östergötlands län,persons on the sheet found in the file,95,1.0,,
+Skaraborgs län,last name,58,0.931,0.862,0.983
+Skaraborgs län,first names,85,0.965,0.918,1.0
+Skaraborgs län,year of birth,86,0.988,0.965,1.0
+Skaraborgs län,name and year,86,0.919,0.86,0.977
+Skaraborgs län,"name and year, letter for letter",86,0.837,0.756,0.919
+Skaraborgs län,"name and year, less the readers' own errors",86,0.887,0.821,0.942
+Skaraborgs län,persons on the sheet found in the file,86,1.0,,
+Södermanlands län,last name,62,0.952,0.887,1.0
+Södermanlands län,first names,91,0.945,0.89,0.989
+Södermanlands län,year of birth,91,0.978,0.945,1.0
+Södermanlands län,name and year,91,0.901,0.835,0.956
+Södermanlands län,"name and year, letter for letter",91,0.857,0.78,0.923
+Södermanlands län,"name and year, less the readers' own errors",91,0.87,0.799,0.927
+Södermanlands län,persons on the sheet found in the file,91,1.0,,
+Stockholms län,last name,181,0.917,0.878,0.956
+Stockholms län,first names,266,0.932,0.902,0.959
+Stockholms län,year of birth,268,0.989,0.974,1.0
+Stockholms län,name and year,268,0.881,0.843,0.918
+Stockholms län,"name and year, letter for letter",268,0.825,0.78,0.869
+Stockholms län,"name and year, less the readers' own errors",268,0.85,0.804,0.889
+Stockholms län,persons on the sheet found in the file,268,1.0,,
+Stockholms stad,last name,125,0.84,0.776,0.904
+Stockholms stad,first names,162,0.907,0.858,0.951
+Stockholms stad,year of birth,190,0.968,0.942,0.989
+Stockholms stad,name and year,190,0.8,0.742,0.858
+Stockholms stad,"name and year, letter for letter",190,0.747,0.684,0.811
+Stockholms stad,"name and year, less the readers' own errors",190,0.772,0.71,0.83
+Stockholms stad,persons on the sheet found in the file,192,0.99,,
+Uppsala län,last name,182,0.94,0.907,0.973
+Uppsala län,first names,263,0.966,0.943,0.985
+Uppsala län,year of birth,264,0.97,0.947,0.989
+Uppsala län,name and year,264,0.905,0.871,0.939
+Uppsala län,"name and year, letter for letter",264,0.848,0.803,0.89
+Uppsala län,"name and year, less the readers' own errors",264,0.874,0.829,0.911
+Uppsala län,persons on the sheet found in the file,264,1.0,,
+Värmlands län,last name,70,0.929,0.857,0.986
+Värmlands län,first names,91,0.945,0.89,0.989
+Värmlands län,year of birth,91,0.978,0.945,1.0
+Värmlands län,name and year,91,0.879,0.813,0.945
+Värmlands län,"name and year, letter for letter",91,0.835,0.747,0.912
+Värmlands län,"name and year, less the readers' own errors",91,0.849,0.772,0.912
+Värmlands län,persons on the sheet found in the file,91,1.0,,
+Västerbottens län,last name,53,0.887,0.792,0.962
+Västerbottens län,first names,90,0.822,0.744,0.9
+Västerbottens län,year of birth,90,0.944,0.889,0.989
+Västerbottens län,name and year,90,0.778,0.689,0.867
+Västerbottens län,"name and year, letter for letter",90,0.678,0.578,0.778
+Västerbottens län,"name and year, less the readers' own errors",90,0.751,0.665,0.834
+Västerbottens län,persons on the sheet found in the file,90,1.0,,
+Västernorrlands län,last name,59,0.864,0.763,0.949
+Västernorrlands län,first names,93,0.957,0.914,0.989
+Västernorrlands län,year of birth,93,0.957,0.914,0.989
+Västernorrlands län,name and year,93,0.849,0.774,0.914
+Västernorrlands län,"name and year, letter for letter",93,0.774,0.688,0.86
+Västernorrlands län,"name and year, less the readers' own errors",93,0.82,0.744,0.886
+Västernorrlands län,persons on the sheet found in the file,93,1.0,,
+Västmanlands län,last name,186,0.828,0.769,0.882
+Västmanlands län,first names,266,0.929,0.898,0.959
+Västmanlands län,year of birth,267,0.963,0.936,0.981
+Västmanlands län,name and year,267,0.809,0.76,0.854
+Västmanlands län,"name and year, letter for letter",267,0.775,0.727,0.82
+Västmanlands län,"name and year, less the readers' own errors",267,0.781,0.729,0.828
+Västmanlands län,persons on the sheet found in the file,267,1.0,,
+Gotlands län,"name and year, against a transcription made by people",479,0.885,,
+Jämtlands län,"name and year, against a transcription made by people",541,0.872,0.822,0.916

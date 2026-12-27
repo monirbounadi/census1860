@@ -1,0 +1,545 @@
+hisco,occhisco,how,people,examples,ipums_label
+01110,01100,group,3,Kemist; Sockerbrukskemistänka,Chemists
+01330,01300,group,2,Blockletare; Geolog,Physical scientists nec
+01350,01300,group,1,Astronom,Physical scientists nec
+01400,01400,same number,1,Laborator,Physical science assistants and technicians
+02000,02000,same number,41,"Ingenjör; Ingenjör, elev; Ingenjör, smed; f.d. ingenjör","Professional engineers, specialisation unknown"
+02120,02100,by hand,17,"Arkitekt; Arkitektelev; Arkitekt, lärare; Arkitekt, elev",Architects
+02210,02200,group,4,Civilingenjör,Civil engineers
+02230,02200,by hand,6,Vägmästare; Vägmästaränka; Vägmästareänka; Vägmästareelev,Civil engineers
+02290,02200,group,2,Konstruktör; Fyringenjör,Civil engineers
+02450,02450,same number,9,"Skeppsbyggmästare; Skeppsbyggmästare, rådman",Ship construction engineers
+03020,03020,same number,356,"Lantmätare; Vice kommissionslantmätare; Lantmätaränka; Lantmätare, hemmansägare",Land surveyors
+03030,03030,same number,1,Gruvmätare,Mine surveyors
+03110,03100,by hand,30,Ritare; Förritare; f.d. kronoritare; f.d. förritare,Draughtsmen
+03160,03100,by hand,4,Kartskrivare; Kartograf; Kartarbetareänka,Draughtsmen
+03190,03100,group,1,Stenhuggeriritare,Draughtsmen
+03200,03200,same number,8,"Teknolog; Studerande, teknolog; Teknist","Technician, specialisation unknown"
+03810,,no counterpart,1,Geschworen,
+03890,,no counterpart,2,Konstmästare,
+04217,04230,by hand,3066,Skeppare; Sjökapten; Skepparänka; Båtskeppare,Ship's masters and captains (sea or inland waterways)
+04220,04240,by hand,43,"Skutskeppare; Kanalskeppare; f.d. pråmåkare; Skutskeppare, undantagsman",Ship's masters and captains (inland waterways)
+04230,04250,by hand,707,Styrman; Styrmansänka; f.d. styrman; Styrmansdotter,Ship's navigating officers and ship's mates
+04240,04260,by hand,656,"Lots; Lotslärling; Kronolots; Lots, hemmansägare",Ship and boat pilots
+05320,05300,group,6,"Agronom; Länsagronom; Hyresgäst, länsagronom",Agronomists and related scientists
+06100,06100,same number,55,"Doktor; Doktorinna; Doktorsänka; Doktor, läkare",Medical doctors and surgeons
+06105,06110,by hand,253,Läkare; Medicinedoktor; Läkaränka; f.d. läkare,Medical doctors and physicians (UK: Medical doctors only)
+06110,06110,same number,5,"Fältskär; Fältskär, piga; Fältskärelev",Medical doctors and physicians (UK: Medical doctors only)
+06140,06110,by hand,21,"Stadsläkare; Stadsläkare, båtstjensläkare; f.d. stadsläkare; Stadsläkare, lektor",Medical doctors and physicians (UK: Medical doctors only)
+06190,06190,same number,6,Skolläkare; Husläkare; Barnläkare,"Medical doctors, nec"
+06310,06300,group,4,Tandläkare; Tandläkareelev; Dentist,Veterinarians
+06510,06300,by hand,105,"Veterinär, elev; Djurläkare; Veterinär, läkare; Veterinärläkare",Veterinarians
+06710,06400,by hand,339,Apotekare; Provisor; f.d. apotekare; Apotekaränka,Pharmacists
+06810,,no counterpart,1,Apotheksarbetare,
+07110,07110,same number,92,Sjuksköterska; Fattigsköterska; Provsyster; f.d. sjuksköterska,Trained nurses
+07210,07210,same number,115,"Sköterska; Sköterska, fattighjon; Fattighjon, sköterska; f.d. bruksskötare",Nurses nfs
+07310,07320,by hand,1055,"Barnmorska; f.d. barnmorska; Jordegumma; Barnmorska, elev",Midwives
+07710,,no counterpart,2,Röntgare,
+07940,07940,same number,1,Karantänchef,Sanitarians
+07990,07990,same number,11,"Vaccinatör; Inhyseshjon, f.d. vaccinatör; Vaccinatris; Hårläkare","Other medical, dental, veterinary and related workers"
+08250,,no counterpart,13,Aktuarie; f.d. aktuarie; Bankaktuarie; Postaktuarie,
+08420,,no counterpart,4,"Systemman; Systemman, lärare",
+11010,11010,same number,142,Kamrer; Kamrerare; Kamreraränka; f.d. kamrer,Accountants
+11020,11020,same number,39,"Revisor; f.d. revisor; Revisor, rättare; Revisoränka",Auditors
+12000,,no counterpart,6,Domhavande; Hovrättsauskultant; Jurist,
+12110,31090,by hand,131,Stadsfiskal; Fiskal; f.d. stadsfiskal; Sakförare,"Government functionaries, nec"
+12210,12200,by hand,716,Rådman; Häradshövding; Vice häradshövding; Rådmansänka,Judge
+12310,12300,by hand,221,Notarie; Notarieänka; f.d. notarie; Stadsnotarie,Notary
+12910,12900,by hand,803,"Nämndeman; f.d. nämndeman; Nämndeman, hemmansägare; f.d. nämndeman, hemmansägare","Jurists (except lawyer, judge or solicitor)"
+13000,13210,by hand,2854,Skollärare; Lärare; Lärarinna; Skolmästare,Teachers (unspecified)
+13030,13220,by hand,190,"Adjunkt; Lektor; Lektorsänka; Adjunkt, präst",Teachers (secondary)
+13100,13100,same number,107,Professor; Docent; Forskare; Professorska,Teachers in higher education
+13200,13220,by hand,98,"Kollega; Kollega, magister; Skoladjunkt; Läroverksadjunkt",Teachers (secondary)
+13215,13210,by hand,23,"Språklärare; Språklärarinna; Språkmästare; Språklärare, kursledare",Teachers (unspecified)
+13250,17130,by hand,32,"Musiklärare; Ritlärare; Sånglärare; f.d. musiklärare, saxare",Music teachers
+13260,13200,group,3,Boklärare; Kontorslärare,Teachers not in higher education
+13275,13200,group,1,Sylärare,Teachers not in higher education
+13280,13990,by hand,2,"Slöjdlärare, torpare; Skomakarelärare",Other teaching personnel
+13290,13200,group,6,Gymnastiklärare; f.d. gymnastiklärare; Simlärare; Simlärarinna,Teachers not in higher education
+13320,13230,by hand,594,Folkskollärare; Folkskolelärare; Barnalärare; Barnalärarinna,Teachers (primary)
+13940,13300,by hand,62,"Rektor; Conrector; Rektor, präst; Filosofiemagister, rektor",School administrators and principals
+13960,13920,by hand,195,"Guvernant; Informator; Informator, student; Mamsell, guvernant",Governesses
+13990,13990,same number,1,Studiemansänka,Other teaching personnel
+14120,14120,same number,2898,Komminister; Kyrkoherde; Pastor; Präst,Ministers of religion
+14130,14130,same number,1,f.d. missionär,Missionaries
+14190,14190,same number,13,"Kateket; Kateket, brukare; f.d. kateket; Kyrkomästare, inhyseshjon",Other ministers of religion
+14990,14900,by hand,1344,"Klockare; Klockare, skollärare; Klockaränka; Klockare, organist",Workers in religion nec
+15120,15100,by hand,26,"Litteratör; Författarinna; Författare; Litteratör, f.d. studerande",Authors
+15900,15900,same number,2,"Föredragare; f.d. föredragare, bergmästare",Others writers
+15920,15220,by hand,6,"Tidningsutgivare; Utgivare; Utgivare, artillerist",Editors
+16000,,no counterpart,3,Konstnär; Konstnäränka,
+16120,81250,by hand,77,"Bildhuggare; Bildhuggare, elev; Bildhuggargesäll; Bildhuggarlärling",Wood carvers
+16130,16130,same number,19,Målarinna; Historiemålare; Landskapsmålare; Porträttmålare,Artistic painters
+16150,16150,same number,15,"Gravör; Etserska; Gravör, sjökapten; Etserska, fattighjon",Engravers and etchers (artistic)
+16190,16190,same number,3,"Konstgjutare; Tingstecknare; Tingstecknare, backstuguhjon",Other specified creative artists
+16220,16200,group,1,"Textare, bonde",Designers
+16240,16200,group,2,Modellör,Designers
+16310,16300,by hand,11,Fotograf,Photographers
+17000,16110,by hand,45,"Artist; Artistänka; Artisthustru; Artist, f.d. löjtnant",Artists nfs and art teachers
+17130,17130,same number,13,Musicus; Musikdirektör,Music teachers
+17135,17120,by hand,13,Kapellist; Konsertmästare; Hovkapellist,Musical performers and musicians nfs
+17140,17120,by hand,925,"Organist; Organist, klockare; Organist, skollärare; Musikant",Musical performers and musicians nfs
+17145,17120,by hand,51,Sångerska; Korsångare; Körsångare; Sångare,Musical performers and musicians nfs
+17150,17120,by hand,82,"Kantor; Kantor, skollärare; Kantor, organist; Kantor, klockare",Musical performers and musicians nfs
+17230,17200,by hand,10,Dansmästare; Balettmästare; f.d. ballettmästare; Dansös,Dancers and dancing teachers
+17320,17300,by hand,68,Skådespelare; Aktör; Aktris; Skådespelerska,Actors and related workers
+17330,17300,group,2,Regissör,Actors and related workers
+17390,17300,by hand,4,Figurantska; f.d. parodist; f.d. figurant,Actors and related workers
+17420,17400,group,3,Teaterföreståndare; f.d. teaterföreståndare,"Producers, performing arts"
+17530,,no counterpart,1,Magiker,
+17540,,no counterpart,1,Ekvillibrist,
+17590,,no counterpart,1,Lindansare,
+17940,17900,group,1,Utropare,Performing artists nec
+18020,18000,by hand,17,Simmerska; Beridare; Hingstridare; Beridaränka,"Athletes, sportsmen and related workers"
+18030,18000,by hand,1,f.d. ridlärare,"Athletes, sportsmen and related workers"
+19120,19100,group,4,Bibliotekarie,"Librarians, archivists and curators"
+19130,19100,group,6,"Antikvarieänka; Arkivarie, registrator; Kammararkivarie; Riksantikvarie","Librarians, archivists and curators"
+19140,19100,group,2,Musägare; Museiägare,"Librarians, archivists and curators"
+19320,19300,by hand,18,Fattigförestånderska; Fattighusförestånderska; Fattigföreståndare; Fattigvårdssyster,Social workers
+19530,19500,group,1,Translator,"Interpreters, translators and philologists"
+19540,19500,group,1,Tingstolk,"Interpreters, translators and philologists"
+19990,19990,same number,1,Konsult,"Other professional, technical and related workers nec"
+20110,20100,by hand,147,Borgmästare; f.d. riksdagsman; Borgmästaränka; Riksdagsman,Legislative officials and heads of government
+20210,20200,by hand,397,Kommissarie; Kammarherre; Kammarjunkare; Konsul,Government administrators
+21000,22190,by hand,144,Förestånderska; Föreståndare; Föreståndarinna; Föreståndaredotter,"Superintendents and managers, nec"
+21110,21110,same number,298,Säteriägare; Direktör; Disponent; Direktöränka,"Proprietors, nfs"
+21220,21120,by hand,968,Fabrikör; Brukspatron; Bruksägare; f.d. fabrikör,Manufacturers nfs
+21230,63220,by hand,150,Jägmästare; Skogsförvaltare; Öfverjägare; Gårdsinspektor,Foresters and wood wardens
+21240,21230,by hand,400,"Byggmästare; Byggmästaränka; f.d. byggmästare; Byggmästare, mjölnare",Builders
+21340,41000,by hand,2,Bodförestånderska,"Working proprietors, nfs"
+21420,,no counterpart,2,Hotellföreståndare,
+21430,51050,by hand,57,Krogförestånderska; Krogföreståndare; Skänkförestånderska; Utskänkningsförestånderska,"Pub, saloon, tavern and coffee house keepers"
+21490,,no counterpart,2,Sjukförestånderska,
+21950,22190,by hand,12,"Syssloman; Syssloman, föreståndare; Syssloman, landsfiskare; Hospitalsyssloman","Superintendents and managers, nec"
+21960,,no counterpart,2,Lotsdirektör; f.d. speditionschef,
+21970,,no counterpart,2,Telegrafdirektör; Postdirektör,
+21990,22190,by hand,3,Bankokommissarie; Klubbförestånderska; Slottsförvaltare,"Superintendents and managers, nec"
+22000,22110,by hand,1623,Inspektor; f.d. inspektor; Inspektorsänka; Förvaltare,Superintendents and managers nfs
+22110,22110,same number,2,Arbetsfördelare; Expeditionschef,Superintendents and managers nfs
+22210,,no counterpart,4,Stationsinspektor; Järnvägsinspektor,
+22220,31050,by hand,80,"Postmästare; f.d. postmästare; Postmästaränka; Postmästare, kapten",Postmasters or postmistresses
+22230,,no counterpart,2,Vagnsmästare; Tågmästare,
+22280,,no counterpart,9,Postförvaltare; Postinspektor; f.d. postinspektor; Postuppsyningsman,
+22290,22150,by hand,48,Hamnfogde; Hallmästare; Hamnkapten; Hamnfogdeänka,"Superintendents and managers, other transport and communications"
+22330,,no counterpart,3,Bodmästare,
+22430,52020,by hand,2902,"Hushållerska; Hushållsmamsell; f.d. hushållerska; Mamsell, hushållerska",Housekeeper
+22440,,no counterpart,1,Linneförvalterska,
+22520,61400,by hand,3701,Rättare; Gårdsrättare; Ladufogde; f.d. rättare,"Farm managers, foremen and supervisors nfs"
+22610,22120,by hand,551,Verkmästare; Bruksförvaltare; Faktor; Bruksinspektor,"Superintendents and managers, manufacturing"
+22620,22130,by hand,87,Gruvfogde; Stigare; Bergsfogdeänka; f.d. gruvfogde,"Superintendents and managers, mining, quarrying, etc."
+22630,22120,by hand,168,Masmästare; f.d. masmästare; Brännmästare; Valsmästare,"Superintendents and managers, manufacturing"
+22640,,no counterpart,7,Kolmästare; Saltpeterssjuderiverkmästaränka; Salpeterverkmästare; f.d. salpetersjuderiverkmästare,
+22650,,no counterpart,3,Myntmästare; f.d. myntmästare; Smidesverkmästare,
+22665,,no counterpart,3,Sockermästare,
+22670,,no counterpart,6,Garverifaktor,
+22675,22170,by hand,45,"Banmästare; Schaktmästare; Schaktfogde; Åhshjon, banmästare","Superintendents and managers, construction, except railway construction"
+22680,22160,by hand,3,Gasmästare; Gasmästaränka,"Superintendents and managers, public utilities"
+22690,22120,by hand,33,Sågmästare; Brädfaktor; Boktryckerifaktor; Skogsrättare,"Superintendents and managers, manufacturing"
+30000,39000,by hand,323,Kammarskrivare; Sekreterare; f.d. kammarskrivare; Kammarskrivaränka,"Clerk, nfs"
+31000,39310,by hand,30,"Landskontorist; Justerare; f.d. landskontorist; Justerare, minuthandlare","Office clerks, specialisation unknown"
+31020,31020,same number,14,Exekutor; Executionsbetjänt; Indrivare; Exekutionsbetjäntänka,Tax collectors
+31030,31030,by hand,233,Häradsskrivare; Fogde; Uppbördsskrivare; Räntmästare,Tax assessors
+31040,31040,same number,901,Kustvakt; Tullvaktmästare; Kustroddare; Sjötullsvaktmästare,Customs officers
+31090,31090,same number,1099,Kronolänsman; Befallningsman; Länsman; Kronofogde,"Government functionaries, nec"
+32190,39000,by hand,48,"Renskrivare; Kopist; f.d. kopist; Karl, kopist","Clerk, nfs"
+33110,33120,by hand,3114,Bokhållare; Handelsbokhållare; Bruksbokhållare; f.d. bokhållare,Bookkeepers and bookkeeping clerks
+33120,33120,same number,2,"f.d. räknerska; Auctionsnotarie, hyresgäst",Bookkeepers and bookkeeping clerks
+33130,33130,same number,8,"Stadskassör; f.d. stadskassör; Stadskassör, rådman","Cashiers, bank or office"
+33135,33130,by hand,44,"Kassör; f.d. kassör; Fortifikationskassör; Kassör, soldat","Cashiers, bank or office"
+33160,33160,same number,2,Biljettförsäljare; Biljettförsäljerska,Cash desk cashier
+33170,37020,by hand,8,Postexpeditör; Postgosse; Postarbetare; Postexpedit,"Postal, mail and telegraph clerks"
+33990,,no counterpart,2,Inkasserare,
+36000,98490,by hand,22,Konduktör; f.d. konduktör,Others skilled railway workers
+36020,36020,same number,1,Järnvägskonduktör,Railway guards (UK) and railroad conductors (US/CAN)
+37000,37020,group,2,Posttjänare; Postman,"Postal, mail and telegraph clerks"
+37030,37030,same number,268,Postiljon; Postiljonänka; Brevbärare; f.d. postiljon,"Mail carriers, aka postmen (UK)"
+37040,37040,same number,56,"Springare; Springgosse; Löpare, båtsman; Löpare",Messengers
+38020,38020,same number,1,Vexelarbetare,Telephone operator
+38040,38030,by hand,97,"Telegrafist; Telegrafist, kommissarie; f.d. telegrafist; Telegrafistson",Telegraph operator
+39110,39100,by hand,16,Bruksskrivare; Materialskrivare; Faktoriskrivare; Montörskrivare,"Stock, weight and shipping clerks"
+39120,39100,by hand,12,Expeditör; Godsförman,"Stock, weight and shipping clerks"
+39140,39100,by hand,23,Tygskrivare; Materialförvaltare; Förrådsman; Förrådsdräng,"Stock, weight and shipping clerks"
+39150,39100,by hand,405,Mätare; Mätaränka; Kalkmätare; Järnvägare,"Stock, weight and shipping clerks"
+39310,39310,same number,301,Kontorist; Kanslist; Kontorsskrivare; Kyrkoskrivare,"Office clerks, specialisation unknown"
+39320,39000,by hand,480,Skrivare; Postskrivare; f.d. skrivare; Vägskrivare,"Clerk, nfs"
+39340,39340,by hand,35,"Tingsskrivare; f.d. tingsskrivare; Tingsskrivaränka, fattighjon; f.d. tingsskrivare, lösdrivare",Legal clerks
+39530,39500,by hand,20,"Registrator; f.d. registrator; Registrator, redogörare, sekreterare",Library and filing clerks
+39950,39900,group,3,Kopierare; f.d. kopierare,Other specified clerks
+41020,41015,by hand,589,Grosshandlare; Grosshandlande; f.d. grosshandlare; Grosshandlaränka,"Merchants, specified large-scale wholesaleing"
+41025,41010,by hand,150,"Handelsmansänka; Handelsman; Handelsmansdotter; Handelsman, borgare","Dealer, merchant etc. (wholesale and retail trade)"
+41030,41010,by hand,5946,Handlande; f.d. handlande; Lanthandlande; Lanthandlare,"Dealer, merchant etc. (wholesale and retail trade)"
+41040,41000,group,1,Säckuthyrare,"Working proprietors, nfs"
+42220,42000,by hand,39,"Fiskköpare; Fiskköparänka; Köpare; Fiskköpare, dräng",Buyers
+42230,44140,by hand,28,"Stadsmäklare; Stadsmäklare, gårdsägare; Spannmålsmäklare",Brokers
+43200,43010,by hand,4,"Agent; Konsularagent, språklärare; Reseagent",Agents nfs
+43220,43020,by hand,1,Handelsresande,Commercial travellers
+43230,43010,by hand,70,"Kommissionär; Kommissionär, lantmätare; Handelsagent; f.d. kommissionär",Agents nfs
+44100,44140,by hand,5,"Mäklare; Mäklaränka; Mäklare, bokhållare",Brokers
+44320,44320,same number,6,"Auktionist; Auctionsförrättare; Auktionist, gäntmakare; f.d. auktionist",Auctioneers
+44330,44330,same number,1,Stadsvärderingsman,Appraisers
+45125,45120,group,1,Säljerska,"Salespeople, wholesale or retail trade"
+45130,45130,same number,1851,Handelsbetjänt; Bodbetjänt; Bodgosse; f.d. handelsbetjänt,Clerks in shops and stores
+45150,45120,group,1,Konstförevisare,"Salespeople, wholesale or retail trade"
+45220,45220,same number,205,"Månglerska; Mångleriidkerska; Månglare; Månglerska, kokerska","Street sellers, pedlars and hawkers, non-food items"
+49030,49030,by hand,134,"Lumpsamlare; Backstuguhjon, lumpsamlare; Inhyseshjon, lumpsamlare; Lumphandlerska","Scrap and junk dealers, scavengers"
+51020,51020,same number,535,"Gästgivare; Gästgivare, hemmansägare; f.d. gästgivare; Värdshusidkare",Hotel keepers and managers
+51030,51030,same number,318,Källarmästare; Krögare; Källarmästaränka; Traktör,Restaurant keepers and managers
+51040,51040,same number,2,Pensionatförestånderska; Pensionatföreståndarinna,Boarding and lodging house keepers and managers
+51050,51050,same number,20,Krogrörelse; Marketenterska; Barägare; Marketentare,"Pub, saloon, tavern and coffee house keepers"
+51090,51090,same number,23,Hyresman; Biljardägare; f.d. biljardägare; Biljardföreståndare,Other hospitality and entertainment keepers and managers
+53100,53100,same number,629,"Kokerska; Kock; f.d. kokerska; Kock, bokhållare",Cooks
+53120,53100,by hand,7,Köksmästare; Köksmästaränka,Cooks
+53130,53100,by hand,7,Köksa; Cafékokerska,Cooks
+53150,53100,group,1,Skeppskock,Cooks
+53190,53100,group,6,Köksjungfru; Kökslärling,Cooks
+53210,53220,by hand,208,Kypare; f.d. kypare; Kyparegosse; Kypargosse,Waiter or waitress
+53220,53220,same number,42,Hofmästare; f.d. hofmästare; Taffeltäckare; Hofmästaränka,Waiter or waitress
+53240,53230,by hand,55,Vinskänk; Skänkjungfru; Vinkypare; f.d. vinskänk,Bartender
+53250,53230,by hand,19,"Utskänkare; f.d. utskänkare; Utskänkare, f.d. handtagare; Barmästare",Bartender
+53290,53290,same number,999,Kökspiga; Källarlärling; Matdräng; Källarelärling,Other food and drink service workers
+54010,54010,same number,69222,Tjänstehjon; Tjänstepiga; Tjänstedräng; Tjänsteflicka,Servants nfs
+54020,54020,same number,171202,"Piga; Inhyseshjon, piga; f.d. piga; Piga, inhyseshjon",House servants nfs and maids
+54030,54030,same number,2292,Betjänt; Tjänare; Kammarjungfru; Kammarpiga,Personal servants and valets
+54035,54040,by hand,458,Barnpiga; Amma; Barnflicka; Barnjungfru,Nursemaids
+54040,54050,by hand,19,Sällskap; Sällskapsdam; Sälskapsmamsell; Sällskapsmamsell,Companions
+54055,54010,group,2,Hotellvärdinna; Hotellvärd,Servants nfs
+54090,54090,same number,70,"Uppassare; Uppasserska; Skolpiga; Skolpiga, skolbarn",Other specified servants
+55130,55100,by hand,1629,Vaktmästare; Vaktmästaränka; f.d. vaktmästare; Stadstjänare,Caretakers and janitors
+55140,55100,by hand,834,Kyrkvaktare; Kyrkoväktare; Kyrkvaktaränka; f.d. kyrkvaktare,Caretakers and janitors
+55220,55200,by hand,515,Städerska; Sopare; f.d. städerska; Ångbåtsstäderska,Charworkers
+55230,55230,same number,1,Fönsterarbetare,Window cleaners
+55240,55240,same number,89,Skorstensfejare; Sotare; Skorstensfejarelärling; Sotaränka,Chimney sweeps
+55290,55290,same number,47,Silverpolererska; Polererska; Silverpolerare; Polerare,"Other charworkers, cleaners and related workers"
+56010,56000,by hand,493,Tvätterska; f.d. tvätterska; Tvättare; Tvättänka,Washing and laundry services
+56065,56000,by hand,8,Strykare; Strykerska,Washing and laundry services
+56080,56000,group,1,Klädbetjänt,Washing and laundry services
+56090,56000,by hand,31,"Vikare; Manglerska; Manglare; Vikare, skollärare",Washing and laundry services
+57025,57020,group,2,Hårfrisörska,Hairdressers
+57030,57030,same number,21,Barberare; f.d. barberarelärling; Barberaränka; Rakerska,Barbers
+57070,57040,by hand,118,Badaremästare; Badare; Badarmästare; Baderska,Bath attendants
+58110,58100,by hand,12,Brandmästare; Brandelev; Brandmästaränka; Sprutmästare,Firefighters
+58220,58220,same number,1122,"Konstapel; Poliskonstapel; Fjärdingsman; Polis, konstapel","Policemen and detectives, public service"
+58300,58410,by hand,21,Krigare; Militär; f.d. militär; f.d. stadsmilitär,"Military, rank unknown"
+58320,58420,by hand,2595,Löjtnant; Kapten; Major; f.d. löjtnant,Military officers
+58330,58430,by hand,4555,Korpral; Sergeant; Fanjunkare; f.d. korpral,Other members of the armed forces
+58340,58430,by hand,44777,Soldat; f.d. soldat; Båtsman; Artillerist,Other members of the armed forces
+58930,58500,by hand,95,Vaktknekt; Fånggevaldiger; Fångknekt; f.d. fånggevaldiger,Prison keepers and guards
+58940,58900,by hand,930,Brandvakt; Tornväktare; Väktare; f.d. brandvakt,Other protective service workers
+58990,58900,by hand,73,Stadssoldat; Skarprättare; Patrullkarl; Politickarl,Other protective service workers
+59220,59990,by hand,35,"Dödgrävare; Dödgrävaränka; Backstuguhjon, dödgrävare; Ungkarl, dödgrävare",Other service workers nec
+59290,59200,group,2,Sveperska,Undertakers and embalmers
+59940,07210,by hand,58,Fattigvårdare; Vårdare; Sjukpiga; Sjukvakterska,Nurses nfs
+59990,59990,same number,457,Orgeltrampare; Ringare; Ringkarl; Markör,Other service workers nec
+61110,61110,same number,246290,Hemmansägare; Bonde; Hemmansbrukare; Åbo,General farmers and farmers nfs
+61115,61115,same number,121130,Torpare; Jordtorpare; Husman; Torparänka,Husbandmen or cottars
+61220,61220,same number,78,"Odlingsman; Odlingsman, backstugusittare; Odlingsmansänka; Odlingsägare",Field crop farmers
+61240,61260,by hand,78,Ladugårdsarrendator; Ladugårdsidkare; Ladugårdsägare; Renhjordsägare,Livestock farmers
+61250,61270,by hand,16,Mjölkarrendator; Koarrendator; Koladugårdsarrendator,Dairy farmers
+61270,61240,by hand,28,Trädgårdsarrendator; Trädgårdsägare; Kungsgårdsarrendator; Trädgårdsarrendatorska,Market gardeners
+61290,61290,same number,1,"Skogstorpare, jordtorpare",Other specialised farmers
+62105,62110,by hand,131754,Dräng; Statdräng; Stathjon; Statkarl,"Farm workers, specialisation unknown"
+62110,62110,same number,252,"Dränggosse; Drängpojke; Dränggosse, tjänstehjon; Dränggosse, skolbarn","Farm workers, specialisation unknown"
+62120,62110,by hand,52,Bondepiga; Gårdspiga; Lappiga; Dalpiga,"Farm workers, specialisation unknown"
+62210,62110,by hand,39,"Betare; Betaränka; Sockerbrukare, betare; Plåtshjon, betare","Farm workers, specialisation unknown"
+62290,62200,group,1,Tröskare,Farm workers (field crop and vegetables)
+62390,62300,group,5,Planteringsvårdare,"Farm labourers, orchard and fruit farm workers"
+62400,62410,by hand,637,Stalldräng; Ladugårdspiga; Stallbetjänt; Ladugårdsdräng,"Livestock workers, general or nfs"
+62410,62410,same number,99,Vallhjon; Vallvaktare; f.d. vallhjon; Vallgosse,"Livestock workers, general or nfs"
+62420,62420,same number,92,Stutdräng; Oxdräng; Oxstillare; f.d. oxdräng,"Cattle workers, except specified dairy"
+62430,62430,same number,27,Fåraherde; Schäfer; Fårdräng; f.d. fåraherde,Sheep workers
+62440,62440,same number,1,"Backstuguhjon, svinaherde",Pig workers
+62460,62460,same number,160,Ryktare; Hållkarl; Riddräng; f.d. ryktare,Horse workers
+62490,62490,same number,54,"Vallackare; Inhyseshjon, vallackare; Vallackaränka; Vallackare, torpare","Livestock workers, nec"
+62510,62500,by hand,96,Deja; f.d. deja; Dejkarl; Koherde,Farm workers (dairy)
+62610,62600,group,2,Hönsgumma,Farm workers (poultry)
+62700,62710,group,1,Trädjordsmästare,Gardeners nfs
+62730,62730,same number,2,"Backstuguhjon, frödragare, fattighjon; Frödragare",Nursery labourers
+62740,62710,by hand,1598,Trädgårdsmästare; Trädgårdsdräng; Trädgårdsmästaränka; f.d. trädgårdsmästare,Gardeners nfs
+62790,62790,same number,1,Örtagårdsmästare,Other nursery workers and gardeners
+62820,62800,group,1,Tröskverksarbetare,Farm machinery operators
+62950,62920,group,2,Ängsvattnare,"Other animal workers e.g., dogs, elephants"
+62970,62920,group,2,Torvare,"Other animal workers e.g., dogs, elephants"
+62990,62990,same number,10,"Stängare; Stängare, piga; Sockenavdragare; Stängare, lärare",Others in agricultural or husbandry
+63110,63110,same number,9,"Huggedräng; Skogsarbetare; Huggedräng, stathjon; Huggedräng, statdräng","Woodsmen and workers in the woods, nfs"
+63120,63120,same number,2,Avverkare; f.d. avverkare,"Lumbermen, loggers and kindred workers"
+63140,63130,by hand,34,"Flottare; Flottkarl; Inhyseshjon, flottkarl; Kriminlöjtnant, flottare",River drivers
+63190,63140,by hand,34,Huggare; Brädvräkare; f.d. huggare; Stävhuggare,Wood cutters and choppers
+63220,63220,same number,1038,Skogvaktare; f.d. skogvaktare; Kronojägare; Kronoskogvaktare,Foresters and wood wardens
+63240,63240,same number,4,"Timmermärkare; f.d. timmermärkare, hemmansägare",Timber cruisers
+63290,63290,same number,6,Trädarbetare; Trädarbetaränka; Vedtorkare,Other forestry workers
+64100,64100,same number,4835,"Fiskare; Fiskaränka; f.d. fiskare; Fiskare, inhyseshjon",Fishermen
+64130,64100,by hand,355,"Strandsittare; Strandfiskare; Strandsitterska; Strandsittare, fiskare",Fishermen
+64920,64920,same number,2,"Fiskodlare; Fiskarbetare, makarebarn",Fish farm workers
+64960,64970,by hand,236,"Jägare; f.d. jägare; Jägare, båtsman; Jägare, dräng",Trappers or hunters
+64990,64990,same number,2,Perlfiskare,"Other fishermen, hunters and related workers"
+71105,71120,by hand,2746,Gruvarbetare; Gruvdräng; Gruvarbetaränka; f.d. gruvarbetare,Miners
+71110,71130,by hand,17,Kalkbruksarbetare; Skifferhuggare; Brytare; Kalkstensbrytare,Quarrymen
+71150,71130,by hand,54,"Bergsprängare; Stensprängare; Inhyseshjon, stensprängare; Stensprängaränka",Quarrymen
+71190,71190,same number,44,Skjutare; Läskerska; Styrare; Spelstyrare,Others working in mines and quarries
+71220,71200,group,1,Krossare,Mineral or stone treaters
+71230,71200,by hand,33,"Bokare; f.d. bokare; Bokaränka; Bokare, hemmansägare",Mineral or stone treaters
+71290,71200,by hand,15,"f.d. skrädare; Sandmakare; Malmarbetare; Stenroddare, f.d. tobaksfabrikör",Mineral or stone treaters
+71380,71300,group,1,Brunsmästare,"Well drillers, borers and related workers"
+72000,72000,same number,106,Stångjärnssmed; Metallarbetare; Stångjärnssmedsgesäll; Stångjärnssmedsmästare,"Metal workers, specialisation unknown"
+72100,72100,same number,451,Hyttarbetare; Smältare; Hyttdräng; Smältardräng,Metal smelter and furnacemen
+72120,72100,by hand,39,Masugnsarbetare; Rostvändare; Smällare,Metal smelter and furnacemen
+72130,72100,group,4,Stålarbetargesäll; Stålarbetarlärling; Stålarbetarmästare; Stålarbetare,Metal smelter and furnacemen
+72170,72100,group,8,"Garmakare; Garrmakare; f.d. garmakare, brukstorpare",Metal smelter and furnacemen
+72190,72300,by hand,95,Uppsättare; Rostbrännare; f.d. uppsättare; Rostbrännaränka,"Metal melters and reheaters, and workers in metal melting mills"
+72200,72200,same number,93,"Valsverksarbetare; Valsare; Valsare, hyresgäst; Vallvarbetare",Metal rollers
+72250,72200,group,1,"Foliererska, fattighjon",Metal rollers
+72390,72300,group,4,"Legerare; Fröken, legerare","Metal melters and reheaters, and workers in metal melting mills"
+72490,72400,by hand,29,Järngjutare; Hopläggare; Metallgjutare; Järngjutargesäll,Metal casters and workers in metal casting plants
+72500,72500,same number,346,"Gjutare; Gjuteriarbetare; Gjutare, arbetare; Gjutarelärling",Metal moulders and coremakers
+72520,72400,by hand,89,Gelbgjutare; Gelbgjutargesäll; Klockgjutare; Tenngjutare,Metal casters and workers in metal casting plants
+72590,72500,group,4,Bälgmakaränka; Gjutrensare,Metal moulders and coremakers
+72620,72600,group,1,Filhärdare,"Metal annealers, temperers and hardeners"
+72640,72600,by hand,8,"f.d. härdare; Sätthärdare; Härdare, tjänstehjon; Härdare","Metal annealers, temperers and hardeners"
+72690,72600,by hand,13,Stålbrännare,"Metal annealers, temperers and hardeners"
+72850,72800,group,1,"Bronserare, piga",Metal platers and coaters
+72890,72800,by hand,7,"Förtennare; Zinkare; Järnbetsare; Zinkare, hemmansägare",Metal platers and coaters
+72940,72800,by hand,1,Kopparskurerska,Metal platers and coaters
+72990,72900,group,3,Skippare,Other (specialised) metal workers
+73100,73100,same number,1,Träarbetare,Wood treaters
+73190,73100,group,2,"Spingare; Spingare, f.d. soldat, gratialist",Wood treaters
+73210,73200,by hand,927,Sågare; Sågdräng; Sågarbetare; Sågkarl,Sawyers and other titled wood/sawmill operatives
+73220,73200,by hand,6,Kantsågare,Sawyers and other titled wood/sawmill operatives
+73240,73200,group,1,Fanersågare,Sawyers and other titled wood/sawmill operatives
+73270,73200,by hand,80,Klampare; Stampare; Drivare; Driverska,Sawyers and other titled wood/sawmill operatives
+73290,81990,by hand,74,Korkskärare; Korkskärerska; Barkare; Korkare,Other makers of wooden products
+73390,73300,by hand,49,Pappersbruksarbetare; Pappersarbeterska; Pappersarbetare; Pappersverkmästare,Papermill machine operators and paper makers
+73400,73300,by hand,82,Pappersmakare; Pappersmakargesäll; Pappersmästare; Pappersgesäll,Papermill machine operators and paper makers
+73490,,no counterpart,1,Sedelskärare,
+74220,74200,by hand,80,Krutarbetare; Sjudare; Salpetersjudare; f.d. sjudare,Gunpowder and explosive makers
+74230,74200,group,2,"f.d. bränkarl; Brännkarlsänka, fattighjon",Gunpowder and explosive makers
+74240,89630,by hand,28,"Kalkbrännare; Kalkugnskarl; f.d. kalkugnskarl; Kalkbrännare, inhyseshjon",Lime burners
+74490,74990,by hand,11,"Destillatör; Destillatör, bryggare; Brännerska; f.d. destillatör",Specified chemical workers nec
+74500,71130,by hand,7,Skiffertäckare; Skifferarbetare,Quarrymen
+74570,74500,group,1,Vaxarbetare,Oil mill workers
+74920,74920,same number,1,Koksare,Fertilizer and manure makers
+74925,74330,by hand,6,Gasarbetare; Gassarbetare,Coal gas makers
+74930,74320,by hand,1906,Kolare; f.d. kolare; Koldräng; Kolaränka,Charcoal burners
+74935,74920,group,5,"Vvarparbetare; Varperska; f.d. varpare, gratialist; Varparbetare",Fertilizer and manure makers
+74990,74990,same number,2,"Limkokare; Inhyseshjon, linkokare",Specified chemical workers nec
+75000,75000,same number,5,Skiftare; Stopperska; Vaddtillverkare; Bomulsarbetare,"Textile workers, specialisation unknown"
+75100,75100,same number,7,"Beredare; Beredare, torpare; f.d. bomullsrivare; f.d. rivare",Fibre preparers
+75115,75100,group,2,Ullsorterare; f.d. ullsorterare,Fibre preparers
+75120,75100,group,1,"Skrubbare, torpare",Fibre preparers
+75125,75100,by hand,7,f.d. plyserska; Ullplysare,Fibre preparers
+75135,75990,by hand,6,"Kardare; Förläggare, styrman; Förläggare; Kardarbetare",Other specialised textile workers nec
+75145,75100,group,2,Häcklare,Fibre preparers
+75190,75100,by hand,4,f.d. nopperska; Tagelrensare; Tagelarbeterska,Fibre preparers
+75220,75200,by hand,66,Spinnare; Spinnmästare; Spolerska; Spinnerska,"Spinners, doublers, twisters and winders"
+75240,75200,group,1,Tvisterska,"Spinners, doublers, twisters and winders"
+75250,75200,group,31,"Silkesvinderska; Vinderska; f.d. silkesvinderska; Silkesvinderska, inneboende","Spinners, doublers, twisters and winders"
+75290,75200,by hand,7,"Skarvare; Tvinnerska; Tvinnerska, dräng; f.d. nysterska","Spinners, doublers, twisters and winders"
+75320,75300,group,1,Vävrensare,Weaving and knitting-machine setters and pattern-card preparers
+75400,75400,same number,380,Väverska; Sidenväverska; Vävare; Klädesvävare,Weavers
+75415,75300,by hand,8,Solvare; Bommerska,Weaving and knitting-machine setters and pattern-card preparers
+75452,75400,group,1,Spetsare,Weavers
+75457,75400,group,11,Mattmästare; Mattarbetare; Matharbetare; Mattmakare,Weavers
+75475,80100,by hand,2,"Lapperska; Idkare, säcklagare",Boot and shoe makers and repairers
+75490,75400,by hand,28,Strumpvävare; Strumpväverska; f.d. strumpvävare; Strumpvävaredotter,Weavers
+75500,75500,same number,30,"Strumpstickare, bonde; Strumpstickare; Stickerska; Stickare",Knitters
+75600,75600,same number,1,Sidenappretör,"Bleachers, dyer or textile product finisher"
+75615,75600,by hand,6,"Blekare; Blekarmästare; Blekmästare; Blekare, arbetare","Bleachers, dyer or textile product finisher"
+75620,75600,group,1,f.d. silkesfärgare,"Bleachers, dyer or textile product finisher"
+75622,75600,by hand,985,Färgare; Färgargesäll; f.d. färgare; Färgaränka,"Bleachers, dyer or textile product finisher"
+75655,75600,group,5,Dressare,"Bleachers, dyer or textile product finisher"
+75690,75600,by hand,9,Överskärare; Överskäraregesäll; Ruggare,"Bleachers, dyer or textile product finisher"
+75710,75700,by hand,227,Repslagare; Repslagargesäll; Sejlargesäll; f.d. repslagare,Rope makers
+75922,75990,by hand,65,Snörmakare; Snörmakargesäll; Snörmakarelärling; Snörmakaränka,Other specialised textile workers nec
+75930,75920,group,1,Spetsgångare,Net maker
+75940,75920,by hand,6,"Nätbindare; Notbindare; Notbyggare; Nätbindaränka, inhyseshjon",Net maker
+75990,75990,same number,9,"Valkare; f.d. tovare; Försvarslös, tovare; f.d. valkare",Other specialised textile workers nec
+76130,76130,same number,21,"Huddragare; Fattigstagare, huddragare; Huddragare, f.d. båtsman; Huddragare, fattighjon",Tanners
+76145,76130,by hand,1613,Garvare; Garvargesäll; Garvaränka; f.d. garvare,Tanners
+76155,76110,group,1,Läderlackerare,"Tanners or fellmongers, specialisation unknown"
+77120,77100,by hand,3330,Mjölnare; Mjölnardräng; f.d. mjölnare; Qvarnägare,Millers and related workers
+77200,77200,same number,327,Sockerbruksarbetare; Sockerbruksdräng; Sockerbruksarbetaränka; Sockerbruksmästare,Sugar refiners
+77310,77310,same number,355,Slaktare; Hemslaktare; Slaktaränka; Slaktarmästare,Butchers
+77330,77310,group,1,Styckmästaränka,Butchers
+77340,77340,same number,1,Korvtillverkare,"Slaughterer, meat cutters or meat packer"
+77460,77400,group,1,Rökare,Cannery workers and other food preservers
+77490,77400,by hand,4,Salteriidkare; Salteriföreståndare; Salteriidkerska,Cannery workers and other food preservers
+77510,77500,by hand,47,Mejerist; Mejerska; Mejerielev; Mejeriarrendator,"Butter, cheese and dairy product makers"
+77520,77500,by hand,7,Separationskarl,"Butter, cheese and dairy product makers"
+77540,77500,group,14,"Osttryckare; Osttryckerska; Osttryckaränka; Osttryckare, stathjon","Butter, cheese and dairy product makers"
+77610,77610,same number,1355,Bagare; Bagargesäll; Bagarlärling; Bagaränka,Baker and confectioner
+77620,77620,same number,1,Brödbagare,Bakers
+77630,77630,same number,222,Konditor; Sockerbagare; Sockerbagargesäll; Sockerbagarelärling,Confectioners and pastry makers
+77690,77690,same number,1,Pepparkaksbagare,Other baked goods makers
+77810,77820,by hand,435,Bryggare; Bryggardräng; f.d. bryggare; Bryggaränka,Brewers
+77820,77830,by hand,31,"Mältare; Mälteriarbetare; Mältaränka; Mältare, arrendator",Maltsters
+77890,77890,same number,1,Vattenbryggare,Other drinks makers and workers
+77920,77990,group,8,"Oljeslagare; Inhyseshjon, oljeslagare",Other food and beverage processors
+78100,78100,same number,65,Tobaksarbetare; Tobaksarbeterska; Tobaksarbetaränka; Tobaksarbetarlärling,Tobacco preparers and tobacco factory workers
+78200,78200,same number,212,Cigarrarbetare; Cigarrmakare; Cigarrlärling; Cigarrmakarelärling,Cigar makers
+78920,,no counterpart,3,Snusmalare; Snusmalaränka,
+78990,78100,by hand,15,"Tobaksspinnare; Tobaksbindarhustru; Tobaksspinnare, tomtägare; f.d. tobaksspinnare",Tobacco preparers and tobacco factory workers
+79100,79120,by hand,11178,Skräddare; Skräddargesäll; Sockenskräddare; Skräddarelärling,Tailors and tailoresses
+79190,79190,same number,1,Snörlivsömmerska,Other garment makers
+79200,79200,same number,1,Fällberedare,Furriers and fur workers
+79220,79200,by hand,65,"Körsnär; Bundtmakare; Körsnär, gesäll; Körsnärlärling",Furriers and fur workers
+79310,79330,by hand,288,Hattmakare; Hattmakargesäll; Hattmakaränka; f.d. hattmakare,Hat makers
+79390,79390,same number,8,"Mössmakare; Mösskräddaränka; Inneboende, mössmakaregesäll; Mössömmerska",Other hat makers
+79400,79400,same number,4,"Klippare; Klippare, torpare, ringkarl; Klippare, brukspastor; Tillskärare",Glove makers and related workers
+79475,79400,by hand,113,Handskmakare; Handskmakaränka; Handskmakargesäll; Handskmakarmästare,Glove makers and related workers
+79510,79520,by hand,1734,Sömmerska; Klädsömmerska; Linnesömmerska; Symamsell,Seamstresses
+79520,79590,by hand,54,"Lagare; Handarbetare; Lagare, bonde; Lagerska",Others hand sewers
+79530,79530,same number,4,Handsksömmerska; Skinnskräddare,Sewers and sewing machine operators
+79590,79320,by hand,27,"Hattsömmerska; f.d. hattsömmerska; Hattsömmare; Mamsell, hattsömmerska",Milliners
+79620,79620,same number,175,Tapetserare; Tapetserargesäll; Tapetserarelärling; Tapetserarlärling,Upholsterers (except vehicle)
+79920,79920,same number,61,Segelduksarbetare; Segelsömmerska; Segelmakare; Segelmakargesäll,"Sail, tent and awning makers"
+79930,79930,same number,4,"Paraplymakare; Paraplymakare, näringsidkare",Umbrella makers
+80110,80100,by hand,10614,Skomakare; Skomakargesäll; Sockenskomakare; Skomakaränka,Boot and shoe makers and repairers
+80130,80100,by hand,52,"Skoflickare; Skoflickare, inhyseshjon; Skoflickare, fattighjon; Skoflickare, backstuguhjon",Boot and shoe makers and repairers
+80190,80100,group,3,Toffelmakare,Boot and shoe makers and repairers
+80200,80200,same number,414,"Skoarbetare; Inhyseshjon, skoarbetare; f.d. skoarbetare; Skoarbetare, inhyseshjon",Specialised occupations in the boot and shoe making industry
+80222,80200,group,3,Lästerska; Lästskärare; Lästare,Specialised occupations in the boot and shoe making industry
+80250,80200,by hand,19,"Skolagare; Skonåtlerska; Nåtlingsföreståndare; Skolagare, fattighjon",Specialised occupations in the boot and shoe making industry
+80290,80200,group,1,Skomåtterska,Specialised occupations in the boot and shoe making industry
+80310,80390,by hand,126,Gördelmakare; Gördelmakargesäll; Gördelmakaränka; Gördelmakarelärling,Other leather goods makers
+80320,80320,same number,835,Sadelmakare; Sadelmakargesäll; Sadelmakaränka; Sadelmakarelärling,Saddlers and harness makers
+80360,80390,by hand,5,Portföljmakare; Portföljmakarlärling; Portföljmakaränka,Other leather goods makers
+81000,81990,by hand,59,"Slöjdare; Slöjdaränka; Backstuguhjon, slöjdare; f.d. slöjdare",Other makers of wooden products
+81120,81120,same number,4,Möbelsnickare; Stolmakare; Möbelmakare; Stolmästaränka,Cabinet makers
+81190,83290,by hand,21,Schatullmakare; Lavettmakargesäll; Lavettmakaränka; f.d. beslagskarl,Other tool makers and metal markers
+81925,81400,by hand,414,Vagnmakare; Vagnmakargesäll; Vagnmakarelärling; Vagnmakarlärling,Wheelwrights and cartwrights
+81930,81500,by hand,348,Tunnbindare; Tunnbindargesäll; Tunnbindarelärling; Tunnbindarmästare,"Coopers, hoop makers and benders"
+81940,83230,by hand,16,"Modellsnickare; Modellssnickare; Modellsnickare, hyresgäst",Pattern makers nfs and nec
+81945,16150,by hand,3,"Xylograf; Snidare; Snidare, torpare",Engravers and etchers (artistic)
+81955,81990,by hand,13,Möbelpolererska; Hovbonare; Pinnpolerare,Other makers of wooden products
+81960,81990,by hand,23,Pipfilare; Pipborrare; Pipfilargesäll,Other makers of wooden products
+81990,81990,same number,30,Skaftare; Träskomakare; Hamnskomakare; Lästmakare,Other makers of wooden products
+82000,82000,same number,8,"Stenarbetare; Inhyseshjon, stenarbetare; Stenbyggarlärling; f.d. stenarbetare",Stone carvers or cutters and stone yard workers
+82020,82000,by hand,244,"Stenhuggare; Stenhuggare, arbetare; Stenhuggarelärling; Stenhuggarlärling",Stone carvers or cutters and stone yard workers
+82090,82000,group,6,"Stenborrare; Inhyseshjon, stenborrare",Stone carvers or cutters and stone yard workers
+83000,83190,by hand,205,"Järnarbetare; Järnarbetaränka; Järnarbetare, hyresgäst; Järnarbetarelärling","Other blacksmiths, hammermen and forgeing-press operators"
+83110,83120,by hand,9089,Smed; Smedsgesäll; Mästersven; Smeddräng,Blacksmiths
+83120,83130,by hand,826,Hammarsmed; Hammarsmedsmästare; f.d. hammarsmed; Hammarsmedsänka,Hammersmiths
+83190,83190,same number,272,"Knippsmed; Räckare; Räckare, dräng; Räcksmed","Other blacksmiths, hammermen and forgeing-press operators"
+83220,83290,by hand,114,"Filare; Filare, hyresgäst; Filhuggare; Filerska",Other tool makers and metal markers
+83250,83210,group,9,Märkare; Upslagargesäll; Upslagaränka; Brickstämplare,Tool makers nfs
+83290,83290,same number,18,"Instrumentsmed; Instrumentsmed, fiskare; Instrumentsmed, orgelbyggargesäll; Instrumentsmed, amakare",Other tool makers and metal markers
+83305,83310,group,3,"Ställare; Ställare, skomakare; Ställerska",Metalworking machine operators
+83320,81230,by hand,332,Svarvare; Svarvargesäll; Järnsvarvare; Svarvaränka,Wood turners and handle makers
+83530,83530,same number,22,Sliparänka; Sliperiarbetare; Slipargesäll; Slipare,Metal grinders and sharpeners
+83540,83540,same number,4,"Lieriktare; Kumphandlare, skärslipare; Skärslipare",Cutlers and cutting instrument makers
+83550,83550,same number,1,Sågtandaränka,"Cutler (knives, forks, spoon)"
+83590,83590,same number,2,Brynare; Gradare,"Other metal grinders, polishers and tool sharpeners nec"
+83915,83190,by hand,33,Knivsmed; Saxare; Skärkarl; Skedmakare,"Other blacksmiths, hammermen and forgeing-press operators"
+83920,83600,by hand,80,Gevärssmed; Pistolsmed; Pipsmed; Gevärsmedsgesäll,Gunsmiths
+83930,83700,by hand,51,"Låssmed; Låsfilaränka; f.d. låssmed; Låssmed, gratialist",Locksmiths
+83960,,no counterpart,2,Stanstryckare; Stansare,
+83990,83190,by hand,944,Spiksmed; Klensmed; Spiksmedsdräng; Spiksmedsmästare,"Other blacksmiths, hammermen and forgeing-press operators"
+84100,84110,by hand,19,"Mekanikus; Klamrare; Idkare, klamrare; Bilbyggare",Mechanics
+84160,84110,group,2,Tröskverksbyggare,Mechanics
+84190,84190,by hand,67,Sprutslagare; f.d. sprutslagare; Sprutslagaränka; Pumpmakare,Other machinery fitters and machine assemblers
+84222,84220,by hand,443,Urmakare; Urmakargesäll; Urmakarelärling; Urmakaränka,Watch and clock makers
+84230,84290,by hand,110,Instrumentmakare; Instrumentmakargesäll; Instrumentmakarelärling; Instrumentmakarlärling,Other specialized instrument makers (not musical instrument makers)
+84290,84290,same number,1,Compassmakare,Other specialized instrument makers (not musical instrument makers)
+84970,84900,group,15,"Möllebyggare; Kvarnbyggare; Kvarnbyggare, lösdrivare",Others in machinery
+84990,84900,group,1,"Inhyseshjon, skruvare",Others in machinery
+85345,,a word that cannot be right in 1860,30,"Lindare; Lindareson; Inhyseshjon, lindare; Lindareson, bonde",
+87105,87120,group,2,Rörläggare; Rörare,Plumbers
+87215,87220,group,1,Gasbrännare,Welders
+87260,87220,group,4,Löderska,Welders
+87310,87320,by hand,114,"Plåtslagare; Plåtslagare, arbetare; Plåtslagararbetare; Plåtslagargesäll","Sheet metal worker, general"
+87330,87330,same number,668,Kopparslagare; Kopparslagargesäll; Kopparslagaränka; Kopparslagarmästare,Coppersmith or copperware maker
+87340,87340,same number,288,Bleckslagare; Bleckslagargesäll; Bleckslagaränka; Bleckslagarelärling,"Tinsmith, tinner or tinker"
+87390,87390,same number,30,"Messingsarbetare; Mässingsarbetare; Messingsslagargesäll; Messingsarbetare, hyresgäst",Other sheet metal workers
+87440,87420,group,18,Brobyggare; Broläggare; Brobyggaredotter; Brobyggareson,Structural metal workers
+87450,87520,by hand,25,Varvsarbetare; Jaktbyggaränka; Jaktbyggare; f.d. varvsarbetare,Ship and boat builders
+88010,88020,by hand,20,Juvelerare; Juveleraränka; f.d. juvelerare; Juvelerargesäll,Jewellers
+88050,88030,by hand,501,Guldsmed; Guldsmedsgesäll; Guldsmedgesäll; Guldsmedsänka,Goldsmith
+88060,88090,by hand,6,"Gulddragare; Gulddragaränka, schölshjon; Gulddragerska; Gulddragaregesällänka",Other jewellery and precious metal workers
+88070,88020,group,8,Guldslagare; Guldslagaränka; f.d. guldslagargesäll; f.d. guldslagare,Jewellers
+88090,88090,same number,26,Myntarbetare; Myntarbetaränka; f.d. myntarbetare,Other jewellery and precious metal workers
+89100,89120,group,2,Glassvepare; Glasmakare,Glass makers
+89120,89120,same number,109,Glasblåsare; f.d. blåsare; Glasblåsarelärling; f.d. glasblåsare,Glass makers
+89156,89400,by hand,13,"Glasslipare; Gesäll, glasslipare; Glassliparhustru; Glassliparänka","Glass engravers, etchers and finishers"
+89190,89190,same number,4,"Uppläggare; Benarbetare; Backstuguhjon, glasmattare",Other specific glass makers
+89210,89200,group,16,"Krukmakare; Krukare; Krukarbetare; Husägare, krukmakare",Pottery and porcelain makers and workers
+89225,89200,group,5,Drejerska,Pottery and porcelain makers and workers
+89242,89300,by hand,541,Tegelslagare; Tegeldräng; Tegelarbetare; Tegelbruksarbetare,Brick and tile makers
+89360,89200,by hand,22,"Tegelbrännare; Kakelarbetare; Kakelman, murare; Kakelmakeriarbetare",Pottery and porcelain makers and workers
+89520,89500,group,1,Glasritare,Pottery and porcelain painters
+91040,91020,group,2,Papparbetare,"Paper and paperboard products makers, except boxes"
+92110,92110,same number,435,Boktryckare; Konstförvant; Boktryckarelärling; Boktryckarlärling,Printers nfs
+92120,92120,same number,65,"Boksättare; Sätterska; Sättare; Backstuguhjon, sättare",Compositors
+92130,92110,group,1,Linjerare,Printers nfs
+92250,92200,by hand,45,"Stentryckare; Stentryckarelärling; Stentryckare, arbetare; Stentryckeriarbetare",Lithographic printers
+92270,92800,by hand,20,Tapettryckare; Tapetmålare; Tapetmakare; Tapettryckargesäll,Textile printers
+92290,92200,group,2,Pappersräknare,Lithographic printers
+92400,92400,same number,1,Graverare,Lithographers
+92415,92400,by hand,43,"Litograf; Litograf, elev; Litografelev; Litografist, tryckare",Lithographers
+92460,92600,by hand,4,"Koppartryckare; Damaskör; Damaskör, rådman; Damaschörgesällänka",Bookbinders and related workers
+92625,92600,by hand,446,Bokbindare; Bokbindargesäll; Bokbindarelärling; Bokbindarlärling,Bookbinders and related workers
+92950,92800,by hand,18,"Kattunstryckare; Kattunstryckare, arbetare; Kattunstryckarhustru; Kattunstryckerska",Textile printers
+92990,92900,by hand,14,Kortarbetare; Kortarbetaränka; Kortarbeterska; Korttarbetare,Other printers and related workers
+93120,93120,same number,1715,Målare; Målargesäll; Målarlärling; Målaremästare,"Painters, construction"
+93920,93400,by hand,64,Förgyllargesäll; Förgyllare; Förgyllarlärling; Förgyllarmästare,Gilders
+93940,,no counterpart,7,Dopperska; Doppare,
+93990,93320,by hand,5,Lackerare; Sprutare; Lackeringsidkerska; Lackeraränka,Lacquerers and enamellers
+94160,94140,by hand,28,"Orgelbyggare; Orgelbyggaränka; Orgelbyggare, snickare; Orgelbyggargesäll",Organ builder
+94180,94110,group,1,Stämmarmästare,Musical instrument maker nfs
+94220,94220,same number,51,"Korgmakare; Korgmakargesäll; Korgmakarelärling; Inhyseshjon, korgmakare",Basket makers
+94230,94230,same number,45,"Borstbindare; Borstare; Borstbindare, arbetare; Borstbindaränka",Brush makers
+94290,94290,same number,43,"Kardmakare; Fläterska; Inhyseshjon, kardmakare; Kardmakare, inhyseshjon",Bristle and straw workers nec
+94920,94920,same number,3,Konservator,"Animal stuffers, taxidermists and shell workers"
+94960,94910,group,4,Ljusstöperska; f.d. ljusstöperska,"Other production or related worker, specialisation unknown"
+94980,94910,group,4,Tjärvräkare; f.d. tjärvräkare,"Other production or related worker, specialisation unknown"
+94990,57030,by hand,108,Kammakare; Perukmakare; Kammakargesäll; Kammakarmästare,Barbers
+95000,95910,by hand,47,"Byggare; Grundläggare; Byggaremästare; Byggare, timmergesäll",Construction workers nec
+95120,95120,same number,2562,"Murare; Murargesäll; Mureriarbetare; Murare, arbetare",Bricklayers
+95130,95190,by hand,429,Kakelugnsmakare; Kakelugnsmakargesäll; Kakelugnsmakaränka; Kakelugnsmakarelärling,Others in construction
+95140,95140,same number,2,Fyrbyggare; Kanalmurare,Plasterers
+95160,95150,by hand,102,Stensättare; Gatläggare; Stenläggare; Stensättaränka,Paviours
+95300,95310,group,6,"Taktäckare; Takläggare; Inhyseshjon, taktäckare; f.d. taktäckare","Roofer, specialisation unknown"
+95410,95410,same number,7619,Snickare; Timmerman; Snickargesäll; Snickarelärling,Carpenter and joiner
+95415,95410,group,5,Brukstimmerman; Hustimmerman,Carpenter and joiner
+95440,95440,same number,115,"Varvstimmerman; Varvstimmerman, hemmansägare",Scaffolders
+95450,87520,by hand,11,"Båtbyggare; Bekstagshjon, båtbyggare; Båtbyggare, hemmansägare; Båtlagare",Ship and boat builders
+95455,87530,by hand,24,Sjötimmerman; Skeppstimmerman; f.d. skeppstimmerman; Skeppsbyggareelev,Shipwrights and ship joiners
+95490,87550,by hand,84,Stockmakare; Blockmakare; Stockmakargesäll; Blockmakaränka,"Block, mast and tackle makers"
+95510,,no counterpart,5,Brukslagare; Gipsarbetare; Gipsgjutare,
+95620,95600,group,1,Kördiktare,Pipe coverers and insulators
+95720,95700,by hand,273,Glasmästare; Glasmästargesäll; Glasmästaränka; f.d. glasmästare,Glaziers
+95950,95950,same number,1,Täckdikare,Demolition workers
+95955,95910,group,4,"Brunnsgrävare; Backstuguhjon, brunnsgrävare",Construction workers nec
+95960,95960,same number,12,Dykare; Dykarl; f.d. dykarl,Marblers
+96910,96900,by hand,307,Maskinist; Maskinarbetare; Undermaskinist; Maskinistänka,Other stationary engine and related equipment operators
+96925,96900,group,5,"Skörare; Skörare, bruksarbetare",Other stationary engine and related equipment operators
+96930,96240,by hand,145,"Eldare; Värmare; Folkskoleeldare; Eldare, jordtorpare",Stationary firemen and firemen nfs
+96950,96900,group,1,Vattenledare,Other stationary engine and related equipment operators
+97120,97120,same number,42,Stuvare; Hamndräng; Skeppstuvare; Längare,Ship boat loaders and dock workers
+97125,97190,by hand,735,Järnbärare; Dragare; f.d. dragare; Brädgårdsarbetare,Other freight handlers
+97145,97140,by hand,39,Packhuskarl; f.d. packhuskarl; Packhuskarlsänka; Packhusförvaltare,Porters
+97152,97150,by hand,82,Tappare; Sillpackare; Packare; Sillpackaränka,Packers
+97190,97190,same number,49,"Stenbärare; Tjänstehjon, inbärare; Vägkarl; Fraktare",Other freight handlers
+97205,97210,group,6,"Uppriggare; Båtriggare; Uppriggare, karl, fjerdtehjon",Riggers nec or nfs
+97400,97410,by hand,31,Grusarbetare; Dikare; Sandgrävare; Grävare,"Navvy, excavator and diggers, nfs"
+97415,97430,by hand,195,"Järnvägsarbetare; Inhyseshjon, järnvägsarbetare; Skottare; Kanalarbetare","Railway builders, workers and labourers"
+97435,97410,group,1,Mudderarbetare,"Navvy, excavator and diggers, nfs"
+97900,97900,same number,1,Stentagsåkare,Material handling equipment operators nec
+97990,97900,group,1,Pumpare,Material handling equipment operators nec
+98135,98120,by hand,10202,Sjöman; Sjömansänka; f.d. sjöman; Sjöfarande,Seamen
+98140,98120,by hand,44,"Jungman; f.d. jungman; f.d. kronojungman; Jungman, backstuguhjon",Seamen
+98190,98190,same number,226,Båtförare; Färjkarl; Roddarkarl; Roddare,"Other crew of boats, ships, etc."
+98220,98200,group,5,Ångbåtseldare; Ångbåtsmaskinist,Ship's engine men
+98320,98320,same number,6,Lokomotivförare,Railway/railroad engineers and enginemen
+98390,98300,group,1,Järnvägsmaskinist,Railway/railroad locomotive operators
+98420,98420,same number,4,Bromsare,Railway brakemen
+98440,98440,same number,1,Spårväxlare,Railway switchmen and shunters
+98500,98550,by hand,340,Åkare; Åkaränka; Förare; Åkardräng,Delivery men and drivers of goods
+98550,98550,same number,1,Skogsförare,Delivery men and drivers of goods
+98590,98190,by hand,68,Bärgare; Bilåkare; Bärgaredotter; Bärgaränka,"Other crew of boats, ships, etc."
+98620,98530,by hand,692,Kusk; f.d. kusk; Vagnman; Kuskänka,"Drivers (personal, for hire)"
+98930,98900,group,3,Dammvakt,Other transport equipment operators
+98940,98900,by hand,92,Fyrvaktare; Fyrmästare; Fyrbiträde; Fyrbetjänt,Other transport equipment operators
+98990,98490,by hand,143,Banvaktare; Banvakt; Brovaktare; Broväktare,Others skilled railway workers
+99900,99120,by hand,45125,"Arbetskarl; Arbetare; Inhyseshjon, arbetskarl; Inhyseshjon, arbetare",Labourers nfs
+99910,99130,by hand,777,Arbetspiga; Stadsarbetare; Stationskarl; Stadsdräng,Common labourers or general labourers
+99920,99140,by hand,38023,"Backstuguhjon; Backstugusittare; Dagkarl; Backstuguhjon, fattighjon","Day labourers (e.g., journalier)"
+99930,99200,by hand,4155,Bruksarbetare; Fabriksarbetare; Fabriksarbeterska; Fabriksflicka,Factory labourers (unspecified)
