@@ -34,10 +34,8 @@ Rows with last name, first names and birth year all right, spelling aside:
 | County | Persons | Right | 95% interval |
 |---|---|---|---|
 | Skaraborgs län | 222,386 | 89% | 82% to 94% |
-| Gotlands län | 50,232 | 88% |  |
 | Gävleborgs län | 135,703 | 88% | 82% to 94% |
 | Hallands län | 119,539 | 87% | 82% to 90% |
-| Jämtlands län | 60,308 | 87% | 82% to 92% |
 | Södermanlands län | 126,758 | 87% | 80% to 93% |
 | Uppsala län | 92,449 | 87% | 83% to 91% |
 | Kopparbergs län | 166,515 | 86% | 79% to 92% |
@@ -45,6 +43,7 @@ Rows with last name, first names and birth year all right, spelling aside:
 | Göteborgs och Bohus län | 215,218 | 85% | 77% to 91% |
 | Stockholms län | 121,655 | 85% | 80% to 89% |
 | Värmlands län | 246,979 | 85% | 77% to 91% |
+| Jämtlands län | 60,308 | 84% | 79% to 89% |
 | Norrbottens län | 68,882 | 83% | 75% to 90% |
 | Malmöhus län | 284,029 | 82% | 73% to 88% |
 | Västernorrlands län | 115,236 | 82% | 74% to 89% |
@@ -54,6 +53,7 @@ Rows with last name, first names and birth year all right, spelling aside:
 | Örebro län | 151,336 | 79% | 70% to 86% |
 | Västmanlands län | 103,339 | 78% | 73% to 83% |
 | Blekinge län | 117,836 | 77% | 69% to 85% |
+| Gotlands län | 50,232 | 77% | 71% to 82% |
 | Stockholms stad | 112,630 | 77% | 71% to 83% |
 | Östergötlands län | 205,212 | 76% | 68% to 84% |
 | Västerbottens län | 81,263 | 75% | 66% to 83% |

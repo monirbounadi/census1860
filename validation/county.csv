@@ -160,5 +160,11 @@ Västmanlands län,name and year,267,0.809,0.76,0.854
 Västmanlands län,"name and year, letter for letter",267,0.775,0.727,0.82
 Västmanlands län,"name and year, less the readers' own errors",267,0.781,0.729,0.828
 Västmanlands län,persons on the sheet found in the file,267,1.0,,
-Gotlands län,"name and year, against a transcription made by people",479,0.885,,
-Jämtlands län,"name and year, against a transcription made by people",541,0.872,0.822,0.916
+Gotlands län,last name,474,0.863,0.805,0.91
+Gotlands län,first names,478,0.885,0.854,0.915
+Gotlands län,year of birth,479,0.992,0.984,0.998
+Gotlands län,"name and year, against a transcription made by people",479,0.77,0.711,0.819
+Jämtlands län,last name,312,0.888,0.821,0.937
+Jämtlands län,first names,516,0.938,0.909,0.962
+Jämtlands län,year of birth,517,0.957,0.938,0.977
+Jämtlands län,"name and year, against a transcription made by people",517,0.841,0.789,0.888
